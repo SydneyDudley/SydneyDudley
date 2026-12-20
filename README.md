@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi everyone, I'm SydneyDudley 📝
 
-<!--
-**SydneyDudley/SydneyDudley** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst · Optimizing for simplicity
 
-Here are some ideas to get you started:
+**Off the clock:** I once fixed a bug by deleting code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Kotlin & Android, R, Lua, Java, JavaScript & Node.js, Elixir, C++ & Python
+
+**About me:** Data analyst · Dart.
+
+**These days:** Building a browser extension; Exploring open source.
+
+Cheers!
